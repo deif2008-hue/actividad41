@@ -3,36 +3,27 @@
      xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <title>Noticias de Arrecife</title>
-        <link>https://example.com/</link>
-        <description>
-            Información meteorológica y noticias de Arrecife.
-        </description>
+        <link>https://deif2008-hue.github.io/actividad41/noticia.html</link>
+        <description>Información meteorológica y noticias de Arrecife.</description>
         <language>es-ES</language>
 
         <atom:link
-            href="https://example.com/rss.xml"
+            href="https://deif2008-hue.github.io/actividad41/rss.xml"
             rel="self"
             type="application/rss+xml"/>
 
         <item>
             <title>El tiempo diario en Arrecife</title>
             <link>https://www.eltiempo24.es/</link>
-            <description>
-                Consulta la previsión meteorológica
-                diaria de Arrecife, Lanzarote.
-            </description>
+            <description>Consulta la previsión meteorológica diaria de Arrecife, Lanzarote.</description>
             <guid isPermaLink="false">arrecife-tiempo-001</guid>
         </item>
 
         <item>
             <title>Cuidemos las playas de Lanzarote</title>
-            <link>https://example.com/noticia.html</link>
-            <description>
-                La importancia de mantener limpias
-                las playas y proteger el medioambiente.
-            </description>
-            <guid>https://example.com/noticia.html</guid>
+            <link>https://deif2008-hue.github.io/actividad41/noticia.html</link>
+            <description>La importancia de mantener limpias las playas y proteger el medioambiente.</description>
+            <guid>https://deif2008-hue.github.io/actividad41/noticia.html</guid>
         </item>
-
     </channel>
 </rss>
