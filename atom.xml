@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+
+    <title>Noticias de Arrecife</title>
+    <subtitle>Información meteorológica y noticias</subtitle>
+
+    <link href="https://example.com/"/>
+    <link href="https://example.com/atom.xml"
+          rel="self"
+          type="application/atom+xml"/>
+
+    <id>https://example.com/atom.xml</id>
+    <updated>2026-12-10T09:00:00Z</updated>
+
+    <author>
+        <name>Noticias de Arrecife</name>
+    </author>
+
+    <entry>
+        <title>El tiempo diario en Arrecife</title>
+        <link href="https://www.eltiempo24.es/"/>
+        <id>urn:arrecife:tiempo:001</id>
+        <updated>2026-12-10T09:00:00Z</updated>
+        <summary>
+            Consulta la previsión meteorológica
+            diaria de Arrecife, Lanzarote.
+        </summary>
+    </entry>
+
+    <entry>
+        <title>Cuidemos las playas de Lanzarote</title>
+        <link href="https://example.com/noticia.html"/>
+        <id>https://example.com/noticia.html</id>
+        <updated>2026-12-10T09:00:00Z</updated>
+        <summary>
+            La importancia de mantener limpias
+            las playas y proteger el medioambiente.
+        </summary>
+    </entry>
+
+</feed>
